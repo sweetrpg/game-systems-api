@@ -1,4 +1,16 @@
 
+## 0.11.1 - 2026-12-11
+
+### <!-- 1 -->🐛 Bug Fixes
+- Require a green image build before preparing a release
+- Only rewrite resolved identity subjects
+
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+- Merge master into develop after v0.11.0
+
+
+
 ## 0.11.0 - 2026-11-27
 
 ### <!-- 0 -->🚀 Features
